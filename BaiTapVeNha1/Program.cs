@@ -148,6 +148,7 @@ namespace BaiTapVeNha1
             ngay = nams % 30; // 368 
             Console.WriteLine($"{s} ngay co {nam} nam,{thang} thang,{ngay} ngay");
             Console.ReadKey();
+
         }
 
     }   
